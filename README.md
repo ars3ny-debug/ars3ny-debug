@@ -11,13 +11,14 @@
   <a href="https://t.me/ars3ny">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
+</p>
 
 ---
 
 ### 🧠 Обо мне
 
 - 🎓 Учусь на 1 курсе бакалавриата **AI Engineering** в Университете ИТМО
-- 🤖 Иду в **ML-инжиниринг** 
+- 🤖 Иду в **ML-инжиниринг**
 
 ---
 
@@ -36,15 +37,20 @@
 
 ---
 
+### 🚀 Проекты
+
+| Проект | Описание |
+| :--- | :--- |
+| [**playlist-to-liked**](https://github.com/ars3ny-debug/<repo>) | CLI-утилита на `spotipy`: массово добавляет все треки из плейлиста Spotify в «Понравившиеся» через Web API. Решает отсутствие штатной кнопки массового лайка (Python, OAuth, tqdm) |
+| [**Olist E-Commerce EDA**](https://github.com/ars3ny-debug/<repo>) | Анализ бразильского маркетплейса Olist на pandas: `merge` / `groupby` / `pivot_table` и RFM-сегментация клиентов на реальных данных |
+
+---
+
 ### 📊 Статистика
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=ars3ny-debug&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="170"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ars3ny-debug&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ars3ny-debug&theme=tokyonight&hide_border=true" alt="Streak" height="170"/>
 </p>
 
 ---
