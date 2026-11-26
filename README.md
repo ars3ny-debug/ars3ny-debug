@@ -43,8 +43,8 @@
 
 | Проект | Описание |
 | :--- | :--- |
-| [**playlist-to-liked**](https://github.com/ars3ny-debug/<repo>) | CLI-утилита на `spotipy`: массово добавляет все треки из плейлиста Spotify в «Понравившиеся» через Web API. Решает отсутствие штатной кнопки массового лайка (Python, OAuth, tqdm) |
-| [**Olist E-Commerce EDA**](https://github.com/ars3ny-debug/<repo>) | Анализ бразильского маркетплейса Olist на pandas: `merge` / `groupby` / `pivot_table` и RFM-сегментация клиентов на реальных данных |
+| [**playlist-to-liked**](https://github.com/ars3ny-debug/playlist-to-liked) | CLI-утилита на `spotipy`: массово добавляет все треки из плейлиста Spotify в «Понравившиеся» через Web API. Решает отсутствие штатной кнопки массового лайка (Python, OAuth, tqdm) |
+| [**Olist E-Commerce EDA**](https://github.com/ars3ny-debug/olist-ecommerce-analysis) | Анализ бразильского маркетплейса Olist на pandas: `merge` / `groupby` / `pivot_table` и RFM-сегментация клиентов на реальных данных |
 | [**cat-similarity-search**](https://github.com/ars3ny-debug/cat-similarity-search) | ML-сервис для поиска похожих фотографий котиков по эмбеддингам MobileNetV2 с pgvector и веб-интерфейсом на Gradio |
 
 ---
